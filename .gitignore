@@ -1,0 +1,7 @@
+# Build artifacts
+/build/
+/nn
+
+# Saved model files and scratch output
+*.nn
+weights.txt
